@@ -3,7 +3,6 @@
 ## Name: POOJA SRI P  
 ## Register Number: 212224230197  
 
-
 ## Aim
 
 To implement image processing techniques using OpenCV and Python, including ROI Segmentation, Handwriting Detection, and Object Detection using the MobileNet-SSD model.
